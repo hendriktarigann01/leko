@@ -229,19 +229,19 @@ export const BRANCHES_CONTENT: BranchContent = {
       id: "branch-deltamas",
       name: "Warung Leko DeltaMas",
       address: "Ruko Cluster Palaris deParis A16, DeltaMas, Cikarang Pusat",
-      phone: "+62 812-3456-xxxx",
+      phone: "+62 812-3456-7890",
     },
     {
       id: "branch-lippo",
       name: "Warung Leko Citywalk Lippo",
       address: "Citywalk Lippo, Jl. MH Thamrin, Cikarang Selatan",
-      phone: "+62 821-2222-xxxx",
+      phone: "+62 812-3456-7891",
     },
     {
       id: "branch-pakuwon",
       name: "Warung Leko Pakuwon Mall Bekasi",
       address: "Pakuwon Mall Bekasi (LG-08), Jl. Pekayon Jaya, Bekasi Selatan",
-      phone: "+62 821-7774-3218",
+      phone: "+62 812-3456-7892",
       hours: "10.00 - 22.00",
     },
     {
@@ -269,7 +269,7 @@ export const LOCATION_CONTENT: LocationContent = {
   subheadline: "Kawasan kuliner Festival Boulevard Lot 6A, Tambun, Bekasi",
   description: "Terletak strategis di pusat kuliner Festival Boulevard Grand Wisata, restoran kami sangat mudah diakses dari gerbang tol Tambun Selatan (Tol Jakarta-Cikampek KM 21). Sangat cocok untuk bersantap siang bersama keluarga atau makan malam sepulang kerja.",
   address: "Perumahan Grand Wisata, Jl. Festival Boulevard Lot 6A, Tambun, Lambangsari, Kec. Tambun Sel., Kabupaten Bekasi, Jawa Barat 17510, Indonesia",
-  phone: "+62 852-8056-1770",
+  phone: "+62 812-3456-7890",
   hours: {
     "Senin - Minggu": "10.00 – 22.00 (Setiap Hari)",
   }
@@ -351,7 +351,7 @@ export const FAQ_CONTENT: FAQContent = {
     {
       id:       "reservation",
       question: "Bagaimana cara melakukan reservasi meja atau ruang VIP?",
-      answer:   "Anda dapat menghubungi kami langsung melalui tombol chat WhatsApp yang tersedia di website ini (+62 852-8056-1770) untuk memesan ruang VIP atau meja rombongan minimal H-1.",
+      answer:   "Anda dapat menghubungi kami langsung melalui tombol chat WhatsApp yang tersedia di website ini (+62 812-3456-7890) untuk memesan ruang VIP atau meja rombongan minimal H-1.",
     },
     {
       id:       "delivery-order",
